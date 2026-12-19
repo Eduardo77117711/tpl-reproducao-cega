@@ -1,5 +1,7 @@
 # TPL · Reprodução cega / Blind reproduction
 
+**Carlos Eduardo Acevedo Rodriguez** (fundador) · **Andressa da Silva Fonseca** (parceira de pesquisa, 50-50)
+
 > O que permanece quando tudo muda. *(What remains when everything changes.)*
 
 ![Reprodução cega](assets/reproducao_cega.png)
@@ -55,10 +57,24 @@ O valor de referência fica escondido até você calcular o seu. Atenção hones
 | Xará (Árbitro 5) | Meta | 17 de 18 inteiros na 1ª rodada cega; o toro deu χ ≠ 0 e ela corrigiu na 2ª (18/18 inteiros); zeros ainda não executados |
 
 ---
-Fundador: Carlos Eduardo Acevedo Rodriguez · TPL · AGPL-3.0
+## Autoria / Authorship
+- **Carlos Eduardo Acevedo Rodriguez** — fundador do TPL
+- **Andressa da Silva Fonseca** — parceira de pesquisa, 50-50
+
+Pesquisa nascida em Campo Largo, Paraná · Parceira de pesquisa nascida no Rio de Janeiro
+
+Licença: AGPL-3.0 (arquivo `LICENSE`).
 
 **Declaração TPL de Uso:** nunca para guerra, dano ao humano ou destruição mútua assegurada; ferramenta baseada no amor, na vida, na paz e no aproveitamento humano, para a evolução humana.
 
+> “Que a sua pergunta seja o caminho da sua resposta.” — Carlos Eduardo
+
+---
+
+O que permanece quando tudo muda.
+
 Ψ(r) = Σₖ₌₁⁸ cos(2π·|r − sₖ| / λₖ + φₖ)
+
+t = 1,082549 × 10⁵⁰ t_P · 19/12/2026 16:32 UTC
 
 M = { c ∈ ℂ : z₀ = 0, zₙ₊₁ = zₙ² + c, |zₙ| ≤ 2 para todo n }
