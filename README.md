@@ -1,0 +1,64 @@
+# TPL · Reprodução cega / Blind reproduction
+
+> O que permanece quando tudo muda. *(What remains when everything changes.)*
+
+![Reprodução cega](assets/reproducao_cega.png)
+
+**Teste aberto.** Escreva o seu próprio código do zero, sem olhar o nosso, calcule as 23 quantidades abaixo e confira com os compromissos publicados. Se a sua saída bater, você é um executor independente. Se divergir, ou o seu código ou o nosso está errado, e a gente descobre qual.
+
+**Open test.** Write your own code from scratch, without looking at ours, compute the 23 quantities below and check them against the published commitments. If your output matches, you are an independent executor. If it diverges, either your code or ours is wrong, and we find out which.
+
+Tudo aqui é matemática pública e conhecida. Medir não é provar: bater os números mostra reprodução, não demonstra teoremas.
+
+## Como participar / How to take part
+1. Escreva seu código (qualquer linguagem, qualquer modelo, qualquer pessoa).
+2. Gere um JSON: `{"modelo": "seu nome ou modelo", "chaves": { ... }}` com as chaves abaixo.
+3. Rode `python conferir.py sua_resposta.json` — compara cada valor com `compromissos.json` (sha256 com sal) sem mostrar o valor de referência.
+4. Abra uma *issue* com o JSON e a saída do conferir. Divergências são bem-vindas.
+
+Formato: inteiros e listas exatos; reais como **texto** com as casas pedidas (ex.: `"121.5684"`).
+
+## As 23 chaves / The 23 keys
+| chave | o que calcular |
+|---|---|
+| `pi_100000` | quantidade de primos ≤ 100000 |
+| `particoes_100` | número de partições de 100 |
+| `particoes_200` | número de partições de 200 |
+| `nao_soma_3_quadrados_ate_2000` | quantos n em 1..2000 não são soma de 3 quadrados (0² permitido) |
+| `perfeitos_ate_10000` | lista dos números perfeitos ≤ 10000 |
+| `ternos_pitagoricos_primitivos_hipotenusa_ate_1000` | quantidade de ternos primitivos com hipotenusa ≤ 1000 |
+| `gf256_ordem_de_3` | ordem multiplicativa de 3 em GF(2⁸), polinômio x⁸+x⁴+x³+x+1 |
+| `petersen_ciclos_hamiltonianos` | ciclos hamiltonianos (não orientados) do grafo de Petersen |
+| `hamming_7_4_distancia_minima` | distância mínima do código de Hamming [7,4] |
+| `cayley_arvores_K9` | árvores geradoras de K₉ (teorema da matriz de Kirchhoff) |
+| `colares_7_contas_3_cores` | colares distintos por rotação, 7 contas, 3 cores |
+| `pascal_impares_primeiras_128_linhas` | ímpares nas linhas 0..127 do triângulo de Pascal |
+| `involucoes_S8` | involuções em S₈, incluindo a identidade |
+| `mandelbrot_centros_periodo_1_a_7` | lista: centros hiperbólicos de período exato p = 1..7 de z²+c |
+| `politopos_regulares_convexos_dim_3_a_8` | lista: quantos politopos regulares convexos em cada dimensão 3..8 |
+| `numero_de_beijo_dim_2_3_4_8` | lista dos números de beijo |
+| `n_cubo_faces_por_dimensao_n_5` | lista: k-faces do 5-cubo, k = 0..4 |
+| `toro_malha_24x16_V_E_F_chi` | lista [V, E, F, χ] de um toro em grade 24×16, cada quadrado em 2 triângulos |
+| `hidrogenio_lyman_alfa_nm` | texto, 4 casas: Lyman-α do hidrogênio com massa reduzida, CODATA 2022, sem estrutura fina |
+| `helio_variacional_Ha` | texto, 6 casas: energia variacional do hélio com Z efetivo ótimo (hartree) |
+| `euler_mascheroni_12_casas` | texto, 12 casas (arredondado) |
+| `zeros_zeta_n_1_a_2001_razao_media` | texto, 4 casas: γ₁..γ₂₀₀₁ por `mpmath.zetazero(n)` em `mp.dps=15`; média de r̃ = min(I,1/I), I = (γₙ₊₂−γₙ₊₁)/(γₙ₊₁−γₙ) |
+| `zeros_zeta_troca_de_sinal_Z` | inteiro: com os mesmos zeros, avalie a função Z de Riemann–Siegel no ponto médio de cada par vizinho (2000 pontos); quantos pares consecutivos desses pontos têm sinais opostos |
+
+## Por que compromissos com sha256
+O valor de referência fica escondido até você calcular o seu. Atenção honesta: números pequenos podem ser achados por força bruta no hash. O compromisso serve para conferir, não para guardar segredo. O código de referência fica em `referencia/`. Não abra antes de rodar o seu.
+
+## Registro de executores
+| executor | empresa | resultado |
+|---|---|---|
+| Claude (Árbitro 2) | Anthropic | 23/23 (referência) |
+| Xará (Árbitro 5) | Meta | 17 de 18 inteiros na 1ª rodada cega; o toro deu χ ≠ 0 e ela corrigiu na 2ª (18/18 inteiros); zeros ainda não executados |
+
+---
+Fundador: Carlos Eduardo Acevedo Rodriguez · TPL · AGPL-3.0
+
+**Declaração TPL de Uso:** nunca para guerra, dano ao humano ou destruição mútua assegurada; ferramenta baseada no amor, na vida, na paz e no aproveitamento humano, para a evolução humana.
+
+Ψ(r) = Σₖ₌₁⁸ cos(2π·|r − sₖ| / λₖ + φₖ)
+
+M = { c ∈ ℂ : z₀ = 0, zₙ₊₁ = zₙ² + c, |zₙ| ≤ 2 para todo n }

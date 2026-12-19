@@ -1,0 +1,29 @@
+{
+ "compromissos": {
+  "cayley_arvores_K9": "baadc1175a177aa5d11ad7a6ddb4dda08ecc6c69ddfd33788171c2a00a254ac4",
+  "colares_7_contas_3_cores": "7560bb310005c67e7b3de85bdad5b0aa16feb099de7546898a44f7ca9951020d",
+  "euler_mascheroni_12_casas": "d734f1bdb6438d2d1aa10bfc735dad64d0872054c6ce2339d6d40f81eee83df8",
+  "gf256_ordem_de_3": "195e5dff6ea0763a2b7d769642eb5660278ab3b06ea1c51b4f16de8cc84e32b2",
+  "hamming_7_4_distancia_minima": "5b654e962955149698e8f89f67c1d1d6fda7b97dc66e79f508201770b68cd15a",
+  "helio_variacional_Ha": "bd0f5bcc79e2f3551bf2deb094cf13b522163658a0111a19193854edcb280fc8",
+  "hidrogenio_lyman_alfa_nm": "f94d45b174fe9a087cc46e89afed06bad733bfadf049803bf26d3ed3b7f6930a",
+  "involucoes_S8": "524b8bfa60136ea76f4876658d439f8c3189215bbe035c62fa7fbf5564df38d6",
+  "mandelbrot_centros_periodo_1_a_7": "b5ffd74fa55fca61e08a562829807105aa0d061d3ef3207a339dc50b25673ed4",
+  "n_cubo_faces_por_dimensao_n_5": "3a659b4906dd116799784652b1771aa31bc5fd7c66330aa780b7b79d72403957",
+  "nao_soma_3_quadrados_ate_2000": "05868cc039f7a0698e69d96fd02d9612b7819795da11b8346f8a80a52d165d19",
+  "numero_de_beijo_dim_2_3_4_8": "53b8726193cfbcc72ed0ea2087cf988ac62e10c1062aa1ce0d61ffa24ea65b39",
+  "particoes_100": "2a0f4c9e1d6c2217df9d3e3476062b8a3011a4c5b4a2efd3351aa69dd802c9b2",
+  "particoes_200": "7ccd197871c0dc584478a5563e692651eab9467f3085c71bd97996977a27b997",
+  "pascal_impares_primeiras_128_linhas": "cf56a54806d52d9bc785e2b50d1cacd56e2c6d7f28c554480667930fb43af7f2",
+  "perfeitos_ate_10000": "120520fdd47b633c5afb9416741d408f6cc81d831d2153306c7327d49cf9c598",
+  "petersen_ciclos_hamiltonianos": "36c8e6ad45d7aad2922ae04b313dced36c02b91835ba89d7ac58c31f7ca2c112",
+  "pi_100000": "1f92186ef8f48f433b12b256448e6ab0a3c89aca81a59f1d9d98240366086005",
+  "politopos_regulares_convexos_dim_3_a_8": "d02ecac9bee4c9fc559ff7bcfc5702127e7121a97c72f79b3860d1c202859099",
+  "ternos_pitagoricos_primitivos_hipotenusa_ate_1000": "e272eb8373ed14d6e2c6e3242b11155616befc40198c7b80a720e43d8de3b1dd",
+  "toro_malha_24x16_V_E_F_chi": "a976ce0783a5b01fe4d20d59dd499f1d6417d1c659a807b2fb19a0a3574daec7",
+  "zeros_zeta_n_1_a_2001_razao_media": "3a234d4570219d68cfc0596f9cc72069bf85ec3bf1d54858eba8e5258fc254ff",
+  "zeros_zeta_troca_de_sinal_Z": "60345d28bed39c165bee285778cea41c50a08fde39d577612e9bb7266f9ca945"
+ },
+ "regra": "sha256(sal|chave|json.dumps(valor, separators=(',',':')))",
+ "sal": "TPL-reproducao-cega-v1"
+}
