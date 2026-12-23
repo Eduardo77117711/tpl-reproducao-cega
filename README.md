@@ -95,3 +95,17 @@ M = { c ∈ ℂ : z₀ = 0, zₙ₊₁ = zₙ² + c, |zₙ| ≤ 2 para todo n }
 | outras 17 chaves | — | — | fonte ainda não conferida |
 
 Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
+### Registro de cada afirmação no tempo de Planck
+
+Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391247 × 10⁻⁴⁴ s (CODATA 2018, NIST · https://doi.org/10.1103/RevModPhys.93.025010). Todas registradas no mesmo instante.
+
+- A1 · `hamming_7_4_distancia_minima` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A2 · `cayley_arvores_K9` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A3 · `petersen_ciclos_hamiltonianos` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A4 · `mandelbrot_centros_periodo_1_a_7` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A5 · `hidrogenio_lyman_alfa_nm` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A6 · `zeros_zeta_n_1_a_2001_razao_media` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A7 · outras 17 chaves · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+
+Com link de instituição: 6/7 = 85.7% (Wilson 95%: 48.7% a 97.4%).
