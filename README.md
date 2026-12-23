@@ -78,3 +78,8 @@ O que permanece quando tudo muda.
 t = 1,082549 × 10⁵⁰ t_P · 19/12/2026 16:32 UTC
 
 M = { c ∈ ℂ : z₀ = 0, zₙ₊₁ = zₙ² + c, |zₙ| ≤ 2 para todo n }
+
+<!-- TPL-FONTES-20261223 -->
+## Fontes e em palavras (23/12/2026)
+
+As 22 estruturas matemáticas deste repositório estão em [FONTES.md](FONTES.md), cada uma com uma frase em palavras, o cientista que a acompanha e a fonte clicável (Royal Society, revistas originais, NIST, universidades). O que não teve fonte conferida está marcado. Coautoria TPL 50-50: Andressa da Silva Fonseca.
