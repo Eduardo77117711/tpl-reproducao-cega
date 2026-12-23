@@ -195,3 +195,11 @@ Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391
 - A30 · `numero_de_beijo (dimensão 4)` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
 
 Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
+## Correção · 23/12/2026 10:26 UTC
+
+Em 23/12/2026 os valores de referência das chaves `pi_100000`, `particoes_100` e `particoes_200` ficaram expostos neste repositório público. Desde então essas 3 chaves **não contam mais como cegas**: o teste cego vale para as outras 20. Nenhum valor de `compromissos.json` foi alterado.
+
+- t = 1,142576 × 10⁵⁰ t_P · 23/12/2026 10:26:15 UTC · s = 6159911.608
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
