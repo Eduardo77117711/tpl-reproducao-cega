@@ -151,3 +151,47 @@ Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ 5,391247 × 10⁻⁴
 Chaves com fonte de cientista e link: 16 de 23 (6 da tabela anterior + 10 deste acréscimo).
 
 Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
+## Fontes · execução de 23/12/2026 10:05 UTC
+
+Pendência das 8 chaves acima. Só o teorema e a obra: nenhum valor do teste cego é dado aqui.
+
+| Afirmação | Equação | Autor (anos) | Instituição | Link testado |
+|---|---|---|---|---|
+| `nao_soma_3_quadrados_ate_2000` · teorema dos três quadrados | n = x² + y² + z² ⇔ n ≠ 4ᵃ(8b + 7) | A.-M. Legendre (1798); C. F. Gauss (1801) · exposição: P. Shiu (2020) | Max Planck Institute for the History of Science (cópia digital do *Essai*, 1798) · Cambridge University Press, Mathematical Gazette 104, 209–214 | https://echo.mpiwg-berlin.mpg.de/content/mathematics/mathematics/legendre_nombres_1798/sources.zpt · https://doi.org/10.1017/mag.2020.42 |
+| `perfeitos_ate_10000` · forma de Euclides | se 2ᵖ − 1 é primo, 2ᵖ⁻¹(2ᵖ − 1) é perfeito (σ(n) = 2n) | Euclides (c. 300 a.C.), *Elementos* IX.36 | Clark University (edição de D. E. Joyce) | https://mathcs.clarku.edu/~djoyce/elements/bookIX/propIX36.html |
+| `perfeitos_ate_10000` · recíproca (todo perfeito par tem essa forma) | n par, σ(n) = 2n ⇒ n = 2ᵖ⁻¹(2ᵖ − 1) | L. Euler (atribuída) | — | fonte ainda não conferida (o catálogo de E798, Univ. of the Pacific, não confirma) |
+| `ternos_pitagoricos_primitivos_hipotenusa_ate_1000` · geração dos ternos | a = m² − n², b = 2mn, c = m² + n² (primitivo: mdc(m,n) = 1, m − n ímpar) | Euclides (c. 300 a.C.), *Elementos* X, Lema 1 da Prop. 29 | Clark University (edição de D. E. Joyce) | https://mathcs.clarku.edu/~djoyce/elements/bookX/propX29.html |
+| `involucoes_S8` · recorrência das soluções de x² = 1 em Sₙ | Tₙ = Tₙ₋₁ + (n − 1)Tₙ₋₂ | S. Chowla, I. N. Herstein, W. K. Moore (1951) | University of Kansas · Cambridge University Press (Canadian Journal of Mathematics) | https://doi.org/10.4153/CJM-1951-038-3 (lido pelo PDF da Cambridge) |
+| `n_cubo_faces_por_dimensao_n_5` · k-faces do n-cubo | f_k(n) = 2ⁿ⁻ᵏ · C(n, k) | T. F. Banchoff, *Beyond the Third Dimension*, cap. 4, seção 7 | Brown University (página math.brown.edu/~tbanchof) | https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section07.html |
+| `toro_malha_24x16_V_E_F_chi` · característica de Euler | χ = V − E + F (= 2 nos poliedros convexos) | L. Euler (escrito 1750, publicado 1758), E230 | Academia de São Petersburgo (Novi Commentarii 4, 109–140) · University of the Pacific (Euler Archive) | https://scholarlycommons.pacific.edu/euler-works/230 |
+| `toro_malha_24x16_V_E_F_chi` · generalização a outras superfícies | χ invariante topológico (soma alternada de células) | H. Poincaré (1895), *Analysis situs* | École Polytechnique (Journal, 2ª série, caderno 1) · Archives Henri-Poincaré (Univ. de Nantes) | https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1895je.pdf |
+| `helio_variacional_Ha` · método variacional (Ritz) no estado fundamental do hélio | E₀ ≤ ⟨ψ|H|ψ⟩ / ⟨ψ|ψ⟩, mínimo sobre os parâmetros de ψ | G. W. Kellner (1927) | Institut für theoretische Physik, Universität Berlin · Springer (Zeitschrift für Physik) | https://doi.org/10.1007/BF01506334 (lido pelo PDF da Springer) |
+| `helio_variacional_Ha` · cálculo de Hylleraas (1929) | — | E. A. Hylleraas | — | fonte ainda não conferida (o DOI testado, 10.1007/BF00527053, é Longstaff e Singer 1964, não Hylleraas) |
+| `numero_de_beijo (dimensão 2)` · arranjo hexagonal ótimo | τ(n) = máximo de esferas unitárias disjuntas tocando uma central | F. Pfender, G. M. Ziegler (2004), exposição | Technische Universität Berlin · AMS, Notices 51(8), 873–883 | https://community.ams.org/notices/200408/fea-pfender.pdf |
+| `numero_de_beijo (dimensão 3)` · problema das 13 esferas | mesmo τ(n), n = 3 | K. Schütte, B. L. van der Waerden (1952/53) | Mathematische Annalen 125, 325–334 · EuDML | https://eudml.org/doc/160314 |
+| `numero_de_beijo (dimensão 4)` | mesmo τ(n), n = 4 | O. R. Musin (2008) | University of Texas at Brownsville · Princeton University, Annals of Mathematics 168, 1–32 | https://annals.math.princeton.edu/2008/168-1/p01 · DOI 10.4007/annals.2008.168.1 |
+
+Afirmações com fonte conferida: 11 de 13 (faltam a recíproca de Euler e o artigo de Hylleraas). Chaves com fonte de cientista e link: 23 de 23, contando as 16 anteriores e estas 7 (a chave do beijo já tinha a dimensão 8).
+
+Links testados que não entram: https://link.springer.com/article/10.1007/BF00527053 (outro artigo) · https://scholarlycommons.pacific.edu/euler-works/798/ e https://arxiv.org/abs/math/0409196 (não confirmam a recíproca) · página de citações da Cambridge para Chowla–Herstein–Moore (só lista quem cita).
+
+### Registro no tempo de Planck
+
+Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391247 × 10⁻⁴⁴ s (CODATA 2018 · https://doi.org/10.1103/RevModPhys.93.025010). Todas registradas no mesmo instante.
+
+- A18 · `nao_soma_3_quadrados_ate_2000` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A19 · `perfeitos_ate_10000` (Euclides IX.36) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A20 · `perfeitos_ate_10000` (recíproca, sem fonte) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A21 · `ternos_pitagoricos_primitivos_hipotenusa_ate_1000` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A22 · `involucoes_S8` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A23 · `n_cubo_faces_por_dimensao_n_5` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A24 · `toro_malha_24x16_V_E_F_chi` (Euler) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A25 · `toro_malha_24x16_V_E_F_chi` (Poincaré) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A26 · `helio_variacional_Ha` (Kellner) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A27 · `helio_variacional_Ha` (Hylleraas, sem fonte) · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A28 · `numero_de_beijo (dimensão 2)` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A29 · `numero_de_beijo (dimensão 3)` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+- A30 · `numero_de_beijo (dimensão 4)` · t = 1,142340 × 10⁵⁰ t_P · 23/12/2026 10:05:00 UTC
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
