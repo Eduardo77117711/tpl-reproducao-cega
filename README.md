@@ -79,6 +79,37 @@ t = 1,082549 × 10⁵⁰ t_P · 19/12/2026 16:32 UTC
 
 M = { c ∈ ℂ : z₀ = 0, zₙ₊₁ = zₙ² + c, |zₙ| ≤ 2 para todo n }
 
+
+---
+
+## Fontes · conferidas em 23/12/2026
+
+| Chave | Autor, obra | Instituição | Fonte |
+|---|---|---|---|
+| `hamming_7_4_distancia_minima` | R. W. Hamming, 1950 | Bell Telephone Laboratories · Bell System Technical Journal 29, 147–160 | https://doi.org/10.1002/j.1538-7305.1950.tb00463.x |
+| `cayley_arvores_K9` | G. Kirchhoff, 1847 | Annalen der Physik und Chemie 72, 497–508 · cópia: Rutgers University | https://sites.math.rutgers.edu/~zeilberg/akherim/kirchoff1847.pdf · https://doi.org/10.1109/TCT.1958.1086426 |
+| `petersen_ciclos_hamiltonianos` | J. Petersen, 1898 · A. B. Kempe, 1886 | L'Intermédiaire des Mathématiciens 5, 225–227 · Royal Society, Phil. Trans. 177, 1–70 | https://aeb.win.tue.nl/graphs/Petersen.html (TU Eindhoven) |
+| `mandelbrot_centros_periodo_1_a_7` | B. B. Mandelbrot, 1980 | Harvard University e IBM · Annals of the New York Academy of Sciences 357, 249–259 | https://doi.org/10.1111/j.1749-6632.1980.tb29690.x (forma original z → λz(1−z); c = λ(2−λ)/4) |
+| `hidrogenio_lyman_alfa_nm` | Mohr, Newell, Taylor, Tiesinga | CODATA / NIST · Reviews of Modern Physics 97, 025002 | https://doi.org/10.1103/RevModPhys.97.025002 |
+| `zeros_zeta_n_1_a_2001_razao_media` | Atas, Bogomolny, Giraud, Roux, 2013 | CNRS, Univ. Paris-Sud · Physical Review Letters 110, 084101 | https://doi.org/10.1103/PhysRevLett.110.084101 |
+| outras 17 chaves | — | — | fonte ainda não conferida |
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
+
+### Registro de cada afirmação no tempo de Planck
+
+Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391247 × 10⁻⁴⁴ s (CODATA 2018, NIST · https://doi.org/10.1103/RevModPhys.93.025010). Todas registradas no mesmo instante.
+
+- A1 · `hamming_7_4_distancia_minima` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A2 · `cayley_arvores_K9` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A3 · `petersen_ciclos_hamiltonianos` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A4 · `mandelbrot_centros_periodo_1_a_7` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A5 · `hidrogenio_lyman_alfa_nm` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A6 · `zeros_zeta_n_1_a_2001_razao_media` · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+- A7 · outras 17 chaves · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
+
+Com link de instituição: 6/7 = 85.7% (Wilson 95%: 48.7% a 97.4%).
+
 <!-- TPL-FONTES-20261223 -->
 ## Fontes e em palavras (23/12/2026)
 
