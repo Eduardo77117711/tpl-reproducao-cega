@@ -109,3 +109,45 @@ Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ t_P, com t_P = 5,391
 - A7 · outras 17 chaves · t = 1,142020 × 10⁵⁰ t_P · 23/12/2026 09:36:12 UTC · s = 6156909.389
 
 Com link de instituição: 6/7 = 85.7% (Wilson 95%: 48.7% a 97.4%).
+
+## Fontes · acréscimo de 23/12/2026
+
+| Chave | Autor, obra | Instituição | Fonte |
+|---|---|---|---|
+| `pi_100000` | B. Riemann, 1859 | Academia de Ciências de Berlim (Monatsberichte) · Trinity College Dublin · Clay Mathematics Institute | https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/ |
+| `particoes_100` | G. H. Hardy e S. Ramanujan, 1918 | London Mathematical Society · Proceedings 2, XVII, 75–115 | https://doi.org/10.1112/plms/s2-17.1.75 |
+| `particoes_200` | G. H. Hardy e S. Ramanujan, 1918 | London Mathematical Society | https://doi.org/10.1112/plms/s2-17.1.75 |
+| `gf256_ordem_de_3` | NIST, FIPS 197 (AES), polinômio x⁸+x⁴+x³+x+1 | NIST | https://doi.org/10.6028/NIST.FIPS.197-upd1 |
+| `colares_7_contas_3_cores` | G. Pólya, 1937 | Acta Mathematica 68, 145–254 | https://doi.org/10.1007/BF02546665 |
+| `pascal_impares_primeiras_128_linhas` | É. Lucas, 1878 | American Journal of Mathematics 1, 184–196 | https://doi.org/10.2307/2369308 |
+| `politopos_regulares_convexos_dim_3_a_8` | L. Schläfli, 1852 (publicado em 1901) | Harvard University (referência) | https://www.math.harvard.edu/media/AllenLiuTheStarsAboveUsThesis.pdf |
+| `numero_de_beijo_dim_2_3_4_8 (só a dimensão 8)` | M. Viazovska, 2017 | Princeton University · Annals of Mathematics 185, 991–1015 | https://doi.org/10.4007/annals.2017.185.3.7 |
+| `euler_mascheroni_12_casas` | L. Euler, E43 (lido em 1734, publicado em 1740) | Academia de São Petersburgo · tradução: Universidade de Mainz | https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Euler-Kreis%20Mainz/E43.pdf |
+| `zeros_zeta_troca_de_sinal_Z` | B. Riemann, 1859 | Academia de Ciências de Berlim · Clay Mathematics Institute | https://www.claymath.org/library/historical/riemann/german/1.pdf |
+| `nao_soma_3_quadrados_ate_2000` | — | — | fonte ainda não conferida |
+| `perfeitos_ate_10000` | — | — | fonte ainda não conferida |
+| `ternos_pitagoricos_primitivos_hipotenusa_ate_1000` | — | — | fonte ainda não conferida |
+| `involucoes_S8` | — | — | fonte ainda não conferida |
+| `n_cubo_faces_por_dimensao_n_5` | — | — | fonte ainda não conferida |
+| `toro_malha_24x16_V_E_F_chi` | — | — | fonte ainda não conferida |
+| `helio_variacional_Ha` | — | — | fonte ainda não conferida |
+| `numero_de_beijo (dimensões 2, 3, 4)` | — | — | fonte ainda não conferida |
+
+### Registro no tempo de Planck (acréscimo)
+
+Cálculo: t = (instante − 13/10/2026 03:21:03,469 UTC) ÷ 5,391247 × 10⁻⁴⁴ s (CODATA 2018, NIST · https://doi.org/10.1103/RevModPhys.93.025010).
+
+- A8 · `pi_100000` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A9 · `particoes_100` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A10 · `particoes_200` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A11 · `gf256_ordem_de_3` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A12 · `colares_7_contas_3_cores` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A13 · `pascal_impares_primeiras_128_linhas` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A14 · `politopos_regulares_convexos_dim_3_a_8` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A15 · `numero_de_beijo_dim_2_3_4_8 (só a dimensão 8)` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A16 · `euler_mascheroni_12_casas` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+- A17 · `zeros_zeta_troca_de_sinal_Z` · t = 1,142053 × 10⁵⁰ t_P · 23/12/2026 09:39:14 UTC · s = 6157090.811
+
+Chaves com fonte de cientista e link: 16 de 23 (6 da tabela anterior + 10 deste acréscimo).
+
+Modelos de linguagem podem errar, mas que a pergunta seja o caminho da sua resposta.
